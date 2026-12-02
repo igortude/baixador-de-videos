@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Baixando vídeo…</title>
+  <link rel="icon" href="icons/icon32.png">
+  <link rel="stylesheet" href="downloader.css">
+</head>
+<body>
+  <main>
+    <h1><img src="icons/icon48.png" alt="" width="28" height="28"> Baixador de Vídeos</h1>
+
+    <section class="card">
+      <label for="name">Nome do arquivo</label>
+      <input id="name" type="text" spellcheck="false">
+      <p id="src" class="src"></p>
+
+      <div id="qualityRow" class="field" hidden>
+        <label for="quality">Qualidade</label>
+        <select id="quality"></select>
+      </div>
+
+      <label class="check" id="convertRow">
+        <input id="convert" type="checkbox" checked>
+        Converter para MP4 (recomendado; desmarque para salvar o .ts original)
+      </label>
+
+      <p id="info" class="info"></p>
+      <p id="warn" class="warn" hidden></p>
+
+      <div class="actions">
+        <button id="start" class="primary" disabled>Carregando…</button>
+        <button id="cancel" class="ghost" hidden>Cancelar</button>
+      </div>
+    </section>
+
+    <section id="progressCard" class="card" hidden>
+      <div class="bar"><div id="bar"></div></div>
+      <div class="stats">
+        <span id="pct">0%</span>
+        <span id="segs"></span>
+        <span id="size"></span>
+        <span id="speed"></span>
+        <span id="eta"></span>
+      </div>
+      <p id="state" class="state"></p>
+    </section>
+
+    <p class="foot">Mantenha esta aba aberta até o download terminar.</p>
+  </main>
+  <script src="lib/mux-mp4.min.js"></script>
+  <script type="module" src="downloader.js"></script>
+</body>
+</html>

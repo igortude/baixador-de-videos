@@ -1,0 +1,79 @@
+* { box-sizing: border-box; }
+body {
+  width: 400px;
+  margin: 0;
+  font: 13px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #1d1d1f;
+  background: #fafafa;
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 12px;
+  background: #fff;
+  border-bottom: 1px solid #e6e6e6;
+}
+.brand { display: flex; align-items: center; gap: 8px; font-size: 14px; }
+.page {
+  margin: 0;
+  padding: 8px 12px;
+  color: #666;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+ul { list-style: none; margin: 0; padding: 0 8px 8px; max-height: 420px; overflow-y: auto; }
+li {
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 8px;
+}
+.row { display: flex; align-items: center; gap: 8px; }
+.tag {
+  flex: none;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: #fff;
+  background: #2b6cb0;
+}
+.tag.hls { background: #c05621; }
+.tag.dash { background: #718096; }
+.name {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-weight: 500;
+}
+.meta { color: #777; font-size: 12px; margin: 4px 0 8px; word-break: break-all; }
+.actions { display: flex; gap: 6px; }
+button {
+  font: inherit;
+  cursor: pointer;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  padding: 6px 10px;
+}
+button.primary { background: #e5383b; color: #fff; font-weight: 600; }
+button.primary:hover { background: #c92a2d; }
+button.primary:disabled { background: #bbb; cursor: not-allowed; }
+button.ghost { background: #fff; border-color: #d0d0d0; color: #333; }
+button.ghost:hover { background: #f0f0f0; }
+.empty { padding: 4px 16px 12px; color: #444; }
+.empty p { margin: 6px 0; }
+.hint { color: #888; font-size: 12px; }
+.status { margin: 0; padding: 0 12px 10px; color: #c92a2d; font-size: 12px; }
+.status:empty { display: none; }
+footer {
+  padding: 8px 12px;
+  background: #fff;
+  border-top: 1px solid #e6e6e6;
+}
+.toggle { display: flex; align-items: center; gap: 8px; color: #444; font-size: 12px; cursor: pointer; }
+.toggle input { accent-color: #e5383b; margin: 0; }

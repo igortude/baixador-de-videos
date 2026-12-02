@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="icons/icon32.png" alt="" width="20" height="20">
+      <strong>Baixador de Vídeos</strong>
+    </div>
+    <button id="scan" class="ghost" title="Procurar vídeos na página (players, &lt;video&gt;)">Escanear página</button>
+  </header>
+  <p id="page" class="page"></p>
+  <ul id="list"></ul>
+  <div id="empty" class="empty" hidden>
+    <p><strong>Nenhum vídeo detectado ainda.</strong></p>
+    <p>Dê <b>play</b> no vídeo e abra esta janela de novo, ou clique em “Escanear página”.</p>
+    <p class="hint">Se a página já estava aberta antes de instalar a extensão, recarregue-a (F5).</p>
+  </div>
+  <p id="status" class="status"></p>
+  <footer>
+    <label class="toggle">
+      <input id="floatButton" type="checkbox" checked>
+      Mostrar botão “Baixar vídeo” ao passar o mouse sobre vídeos
+    </label>
+  </footer>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "baixador-de-videos",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Extensão do Chrome que detecta vídeos MP4, WebM e HLS na página e faz o download.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\"",
+    "package": "sh scripts/empacotar.sh"
+  }
+}
